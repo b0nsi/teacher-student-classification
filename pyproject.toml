@@ -1,0 +1,26 @@
+[project]
+name = "teacher-student-classification"
+version = "0.1.0"
+description = "How closely does a small local embedding model agree with a large model when sorting your documents into six categories? Code only; bring your own documents and labels."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sasha Bonsignore" }]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "torch>=2.4",
+    "transformers>=4.45",
+    "sentencepiece>=0.2",
+    "pypdf>=5.0",
+    "python-docx>=1.1",
+    "openpyxl>=3.1",
+    "python-pptx>=1.0",
+]
+
+[tool.uv]
+# A set of scripts, not an installable package.
+package = false

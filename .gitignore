@@ -1,0 +1,12 @@
+documents/
+work/
+__pycache__/
+*.pyc
+.venv/
+# your own data and outputs stay out of version control
+data/documents.csv
+data/labels.csv
+data/second_labels.csv
+results/
+figures/
+demo/
