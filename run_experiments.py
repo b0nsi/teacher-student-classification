@@ -125,7 +125,7 @@ def summary(out, pieces):
     for part, c in flag.items():
         print(f"\n== confidence flag, {part}: confident {c['confident']['agree']:.0f}/{c['confident']['n']} = {c['confident']['pct']:.1f}%; "
               f"doubtful {c['doubtful']['agree']:.0f}/{c['doubtful']['n']}" + (f" = {c['doubtful']['pct']:.1f}%" if c['doubtful']['n'] else "") + "; "
-              f"sent on {100 * c['share_sent_on']:.1f}% -> {100 * c['agreement_if_sent_on']:.1f}% agreement")
+              f"sent on {100 * c['share_sent_on']:.1f}% -> {100 * c["agreement_if_sent_on"]:.1f}% if the large model then agreed on every one sent on (a calculation, not a result)")
 
 
 def main():
